@@ -1,0 +1,12 @@
+# Never commit client materials (credential + private address). They live outside this folder; this is a backstop.
+client-materials/
+**/client-materials/
+*.pdf
+# Original full-size photos (optimised copies are in public/img/photos)
+tools/photo-src/
+node_modules/
+.playwright-mcp/
+*.log
+.DS_Store
+Thumbs.db
+.env*
